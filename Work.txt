@@ -1,0 +1,17 @@
+Travel Direction Recommendation Model Based on Photos of User Social Network Profile
+
+
+Place_Id	
+Place_Name	
+Category	
+City	
+Price	
+Rating	
+Time_Minutes	
+Lat	
+Lon
+Rstatus	
+User1_Profile_Photo	
+User2_Profile_Photo
+Hashcode
+
